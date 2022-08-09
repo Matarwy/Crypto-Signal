@@ -14,6 +14,8 @@ from exchange import ExchangeInterface
 from notification import Notifier
 from behaviour import Behaviour
 
+import utils.transport
+import utils.session
 def main():
     """Initializes the application
     """
